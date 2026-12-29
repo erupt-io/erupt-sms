@@ -10,7 +10,7 @@ SMS across vendors on [erupt](https://www.erupt.xyz), built on [SMS4J](https://s
 </dependency>
 ```
 
-Needs erupt 2.4.0 or newer. H2 comes along as the zero-config database; set `spring.datasource.*` to use another.
+Needs erupt 2.5.0 or newer. H2 comes along as the zero-config database; set `spring.datasource.*` to use another.
 
 ## Try it
 
